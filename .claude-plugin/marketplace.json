@@ -1,0 +1,13 @@
+{
+  "name": "traceforge-proof-gate",
+  "owner": {
+    "name": "TraceForge Lab"
+  },
+  "description": "Stop Claude Code from claiming tests pass or a bug is fixed unless a check ran after the last edit and succeeded.",
+  "plugins": [
+    {
+      "name": "proof-gate",
+      "source": "./plugins/proof-gate"
+    }
+  ]
+}

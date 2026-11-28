@@ -1,0 +1,9 @@
+{
+  "name": "proof-gate",
+  "version": "0.1.0",
+  "description": "Stop Claude Code from claiming tests pass or a bug is fixed unless a check ran after the last edit and succeeded.",
+  "author": {"name": "TraceForge Lab"},
+  "repository": "https://github.com/traceforge-lab/proof-gate",
+  "license": "MIT",
+  "keywords": ["hooks", "verification", "testing", "quality"]
+}
