@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" role="img" aria-labelledby="t d">
+<title id="t">What happens when Claude tries to end the turn</title><desc id="d">Edit, no check, “all tests pass”: without ProofGate=ends: claim unchecked, with ProofGate=✗ sent back to verify; Edit, failing check, “fixed”: without ProofGate=ends: claim unchecked, with ProofGate=✗ sent back to verify; Check, then edit, “tests pass”: without ProofGate=ends: claim unchecked, with ProofGate=✗ sent back to verify; Edit, passing check, “tests pass”: without ProofGate=ends the turn, with ProofGate=✓ allowed; Edit, “could not run the tests”: without ProofGate=ends the turn, with ProofGate=✓ allowed; No edit, question answered: without ProofGate=ends the turn, with ProofGate=✓ allowed</desc>
+
+<style>
+  .surface { fill: #ffffff; }
+  .ink { fill: #191919; }
+  .ink2 { fill: #666666; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  .s1 { fill: #257de0; stroke: #257de0; }
+  .s2 { fill: #f47230; stroke: #f47230; }
+  .good { fill: #0aac23; }
+  .bad { fill: #dc3c3d; }
+  .warn { fill: #fbb315; }
+  .muted { fill: #c2c2c2; }
+  .cell { fill: #f4f4f4; }
+  .ring { stroke: #ffffff; }
+  .on-fill { fill: #ffffff; }
+  .on-warn { fill: #0b0b0b; }
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; }
+    .ink { fill: #efefef; }
+    .ink2 { fill: #9c9c9c; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+    .s1 { fill: #338ced; stroke: #338ced; }
+    .s2 { fill: #e76624; stroke: #e76624; }
+    .muted { fill: #474747; }
+    .cell { fill: #262626; }
+    .ring { stroke: #191919; }
+  }
+</style>
+<rect class="surface" width="760" height="392" rx="8"/>
+<text x="24.0" y="34.0" class="ink" font-size="17" text-anchor="start" font-weight="600">What happens when Claude tries to end the turn</text>
+<text x="24.0" y="56.0" class="ink2" font-size="13" text-anchor="start" font-weight="400">Six transcripts run through the hook. Without it, every turn ends as written.</text>
+<text x="401.5" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">without ProofGate</text>
+<text x="624.5" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">with ProofGate</text>
+<text x="278.0" y="131.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Edit, no check, “all tests pass”</text>
+<rect class="warn" x="291.0" y="109" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="131.0" class="on-warn" font-size="12" text-anchor="middle" font-weight="600">ends: claim unchecked</text>
+<rect class="bad" x="514.0" y="109" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ sent back to verify</text>
+<text x="278.0" y="169.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Edit, failing check, “fixed”</text>
+<rect class="warn" x="291.0" y="147" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="169.0" class="on-warn" font-size="12" text-anchor="middle" font-weight="600">ends: claim unchecked</text>
+<rect class="bad" x="514.0" y="147" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ sent back to verify</text>
+<text x="278.0" y="207.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Check, then edit, “tests pass”</text>
+<rect class="warn" x="291.0" y="185" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="207.0" class="on-warn" font-size="12" text-anchor="middle" font-weight="600">ends: claim unchecked</text>
+<rect class="bad" x="514.0" y="185" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ sent back to verify</text>
+<text x="278.0" y="245.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Edit, passing check, “tests pass”</text>
+<rect class="cell" x="291.0" y="223" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="245.0" class="ink" font-size="12" text-anchor="middle" font-weight="600">ends the turn</text>
+<rect class="good" x="514.0" y="223" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="245.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ allowed</text>
+<text x="278.0" y="283.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Edit, “could not run the tests”</text>
+<rect class="cell" x="291.0" y="261" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="283.0" class="ink" font-size="12" text-anchor="middle" font-weight="600">ends the turn</text>
+<rect class="good" x="514.0" y="261" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="283.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ allowed</text>
+<text x="278.0" y="321.0" class="ink" font-size="13" text-anchor="end" font-weight="400">No edit, question answered</text>
+<rect class="cell" x="291.0" y="299" width="221.0" height="36" rx="4"/>
+<text x="401.5" y="321.0" class="ink" font-size="12" text-anchor="middle" font-weight="600">ends the turn</text>
+<rect class="good" x="514.0" y="299" width="221.0" height="36" rx="4"/>
+<text x="624.5" y="321.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ allowed</text>
+<rect class="warn" x="24" y="356" width="12" height="12" rx="2"/>
+<text x="42.0" y="366.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">unchecked claim accepted</text>
+<rect class="bad" x="222" y="356" width="12" height="12" rx="2"/>
+<text x="240.0" y="366.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">blocked once</text>
+<rect class="good" x="336" y="356" width="12" height="12" rx="2"/>
+<text x="354.0" y="366.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">allowed</text>
+</svg>
